@@ -50,10 +50,10 @@ That being said, there are still a lot of missing data for key fields such as pa
 Following are three data summaries, each corresponding to the set of attributes relevant to a specific designation type:
 
 ### Individual
-<img width="720" height="658" alt="image" src="https://github.com/user-attachments/assets/a8e05881-9461-4601-b4f4-bb2f95c8573b" />
+<img width="520" height="350" alt="image" src="https://github.com/user-attachments/assets/a8e05881-9461-4601-b4f4-bb2f95c8573b" />
 
 ### Entity
-<img width="727" height="597" alt="image" src="https://github.com/user-attachments/assets/400c23a3-0ffa-444d-8fb3-6d388e481c73" />
+<img width="527" height="350" alt="image" src="https://github.com/user-attachments/assets/400c23a3-0ffa-444d-8fb3-6d388e481c73" />
 
 ### Ship
 <img width="698" height="342" alt="image" src="https://github.com/user-attachments/assets/07df855c-bee2-4943-ba71-d818708ba701" />
